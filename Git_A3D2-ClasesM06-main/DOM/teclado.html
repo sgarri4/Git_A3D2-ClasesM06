@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .tecla {
+            width: 100px;
+            height: 100px;
+            border: 5px grey solid;
+            border-radius: 3px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 40px;
+            color: grey;
+            text-align: center;
+            margin: 5px;
+        }
+
+        .boton {
+            height: 50px;
+            border: 5px grey solid;
+            border-radius: 3px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 20px;
+            color: grey;
+            text-align: center;
+            margin: 5px;
+            padding: 5px;
+            background-color: azure;
+            display: inline-block;
+        }
+
+        #teclado{
+            display: flex;
+            flex-wrap: wrap;
+            width: 600px;
+        }
+
+        #miTexto{
+            width: 300px;
+            height: 50px;
+            background-color: blueviolet;
+            color: white;
+            font-size: 24px;
+        }
+
+        
+    </style>
+    <title>Ejemplo 1 - Hello World JS</title>
+</head>
+
+<body>
+    <h1 id="titulo">Teclado númerico</strong></h1>
+    <div id="miTexto"></div> 
+    <div class="boton" onclick="borrarLetra()">borrar letra</div>
+    <div class="boton" onclick="comprobar()">comprobar</div>
+    <div id="teclado">
+
+    </div>
+    <script src="teclado.js">
+    </script>
+</body>
+
+</html>
